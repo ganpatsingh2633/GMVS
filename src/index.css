@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 213 52% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 52% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 52% 15%;
+
+    --primary: 13 88% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 213 52% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 213 20% 40%;
+
+    --accent: 123 46% 34%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 20% 88%;
+    --input: 213 20% 88%;
+    --ring: 13 88% 55%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 213 52% 15%;
+    --sidebar-primary: 13 88% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 20% 96%;
+    --sidebar-accent-foreground: 213 52% 15%;
+    --sidebar-border: 213 20% 88%;
+    --sidebar-ring: 13 88% 55%;
+
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --gradient-warm: linear-gradient(135deg, hsl(13 88% 55%), hsl(13 88% 65%));
+    --gradient-nature: linear-gradient(135deg, hsl(213 52% 25%), hsl(213 52% 35%));
+    --shadow-warm: 0 10px 40px -10px hsl(13 88% 55% / 0.3);
+    --shadow-soft: 0 4px 20px -4px hsl(213 52% 15% / 0.08);
+  }
+
+  .dark {
+    --background: 213 40% 8%;
+    --foreground: 0 0% 96%;
+    --card: 213 35% 12%;
+    --card-foreground: 0 0% 96%;
+    --popover: 213 35% 12%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 13 88% 58%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 213 52% 35%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 213 25% 18%;
+    --muted-foreground: 213 15% 65%;
+    --accent: 123 46% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 213 25% 22%;
+    --input: 213 25% 22%;
+    --ring: 13 88% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 md:py-24;
+  }
+  .container-narrow {
+    @apply max-w-6xl mx-auto;
+  }
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+  .gradient-nature {
+    background: var(--gradient-nature);
+  }
+  .shadow-warm {
+    box-shadow: var(--shadow-warm);
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .text-gradient-warm {
+    background: var(--gradient-warm);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .hover-lift {
+    @apply transition-all duration-300;
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-warm);
+  }
+}
