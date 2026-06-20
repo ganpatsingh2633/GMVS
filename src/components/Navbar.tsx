@@ -15,7 +15,6 @@ const navGroups: NavGroup[] = [
     children: [
       { label: "About GMVS", path: "/about", desc: "Vision, mission and objectives" },
       { label: "Awards & Honours", path: "/awards", desc: "Recognition and milestones" },
-      { label: "Annual Reports", path: "/annual-reports", desc: "1997 – present" },
     ],
   },
   {
